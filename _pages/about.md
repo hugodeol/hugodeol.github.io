@@ -2,33 +2,33 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
+subtitle: Postdoctoral Researcher · CEDRIC (ROC team), Conservatoire national des arts et métiers (Cnam), Paris
 
 profile:
   align: right
   image: prof_pic.jpg
-  image_circular: false # crops the image to make it circular
+  image_circular: false
   more_info: >
-    <p>555 your office number</p>
-    <p>123 your address street</p>
-    <p>Your City, State 12345</p>
+    <p>CEDRIC Lab, Cnam</p>
+    <p>292 rue Saint-Martin</p>
+    <p>75003 Paris, France</p>
 
-selected_papers: true # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
+selected_papers: true
+social: true
 
 announcements:
-  enabled: true # includes a list of news items
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
+  enabled: true
+  scrollable: true
+  limit: 5
 
 latest_posts:
-  enabled: true
-  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 3 # leave blank to include all the blog posts
+  enabled: false
 ---
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+I am a postdoctoral researcher at the [CEDRIC laboratory](https://cedric.cnam.fr/) (ROC team), Conservatoire national des arts et métiers (Cnam), Paris, currently working on the ANR **V2XAntiJam** project (Dynamic Cooperative Anti-Jamming in 6G C-V2X Systems).
 
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+My research lies at the intersection of **wireless networks** and **machine learning**, with a focus on resource-constrained IoT devices. My current work addresses **jamming identification** in IoT and vehicular networks through **personalized multimodal federated learning**, combining received-signal spectrograms and network KPIs, including settings with missing modalities. I also contribute to an experimental **5G Standalone testbed** comparing open-source RAN stacks (srsRAN, OpenAirInterface, OCUDU) and monolithic versus disaggregated RAN architectures.
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+I received my Ph.D. in 2025 under a joint program between **Université Paris-Saclay** (LISN, France) and **SOKENDAI** (National Institute of Informatics, Japan), supervised by Prof. Lila Boukhatem and Prof. Megumi Kaneko. My thesis studied multi-band (Sub-6 GHz/mmWave) assignment for IoT short-packet communications using deep reinforcement learning and federated learning.
+
+**Research interests:** federated learning and personalization · multimodal learning · multi-agent deep reinforcement learning · energy-efficient and lightweight models · jamming detection · radio resource allocation · 5G Standalone and O-RAN.
