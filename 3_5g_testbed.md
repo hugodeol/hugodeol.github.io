@@ -12,4 +12,4 @@ I contribute to the deployment of a **5G Standalone testbed** at Cnam to benchma
 
 In the longer term, the testbed will be used to validate jamming detection methods under real radio conditions.
 
-**Related publications:** *Monolithic versus Disaggregated 5G-RAN Open Systems*, submitted to IEEE TNSM.
+**Related publications:** _Monolithic versus Disaggregated 5G-RAN Open Systems_, submitted to IEEE TNSM.
