@@ -6,8 +6,6 @@ subtitle: Postdoctoral Researcher · CEDRIC (ROC team), Conservatoire national d
 
 profile:
   align: right
-  image: prof_pic.jpg
-  image_circular: false
   more_info: >
     <p>CEDRIC Lab, Cnam</p>
     <p>292 rue Saint-Martin</p>
